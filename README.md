@@ -68,6 +68,26 @@ A página HTML lê `data/cambio.json` automaticamente. Se o arquivo não existir
 
 ---
 
+## Como citar
+
+Se você utilizar estes dados ou código em sua pesquisa ou reportagem, por favor utilize a seguinte referência:
+
+**Formato APA:**
+> Marinho, W. (2026). Análise da Série Histórica de Câmbio USD/BRL: Dinâmica Cambial e Desvalorização do Real (1984-2026) [Data set]. Portal F5. https://doi.org/10.5281/zenodo.19751147
+
+**BibTeX:**
+```bibtex
+@software{marinho_cambio_2026,
+  author = {Marinho, Wederson},
+  title = {Análise da Série Histórica de Câmbio USD/BRL: Dinâmica Cambial e Desvalorização do Real (1984-2026)},
+  url = {https://github.com/portalf5/cambio-real},
+  doi = {10.5281/zenodo.19751147},
+  year = {2026}
+}
+```
+
+---
+
 ## Portal F5
 
 Jornalismo econômico e de dados com foco em clareza, contexto e independência editorial.

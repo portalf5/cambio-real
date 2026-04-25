@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+authors:
+  - family-names: "Marinho"
+    given-names: "Wederson"
+    orcid: "https://orcid.org/0009-0004-6401-3465"
+title: "Análise da Série Histórica de Câmbio USD/BRL: Dinâmica Cambial e Desvalorização do Real (1984-2026)"
+version: 1.0.0
+doi: 10.5281/zenodo.19751147
+date-released: 2026-04-24
+url: "https://github.com/portalf5/cambio-real"
+keywords:
+  - "data-journalism"
+  - "economics"
+  - "brazil"
+  - "exchange-rate"
+  - "bcb"
+  - "opendata"
+  - "python"
+  - "auditability"

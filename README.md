@@ -1,6 +1,6 @@
 # O dólar triplicou de preço enquanto você dormia
 
-**Reportagem de dados interativa — Portal F5**  
+**Reportagem de dados interativa, Portal F5**  
 Por **Wederson Marinho** · Jornalista e cientista de dados (ORCID: 0009-0004-6401-3465)
 
 Análise da série histórica de câmbio USD/BRL do Banco Central do Brasil mostrando como cada crise econômica desvalorizou o real.
@@ -32,7 +32,7 @@ Série contínua: 41 anos de história
 
 API pública: `https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados`  
 Portal: [dadosabertos.bcb.gov.br](https://dadosabertos.bcb.gov.br)  
-Licença: ODbL — Open Data Commons Open Database License
+| Licença | ODbL (Open Data Commons Open Database License) |
 
 ---
 
@@ -63,7 +63,8 @@ A página HTML lê `data/cambio.json` automaticamente. Se o arquivo não existir
 ## Licenças
 
 **Dados:** ODbL — Open Data Commons Open Database License (Banco Central do Brasil)  
-**Código:** MIT License
+**Código:** MIT License  
+**DOI:** [10.5281/zenodo.19751147](https://doi.org/10.5281/zenodo.19751147)
 
 ---
 

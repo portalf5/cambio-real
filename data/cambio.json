@@ -1,0 +1,2411 @@
+{
+  "gerado_em": "2026-04-24T21:55:04.429488",
+  "fonte": "Banco Central do Brasil — SGS 1",
+  "licenca": "ODbL",
+  "serie": [
+    {
+      "data": "1984-11-30",
+      "cambio": 0.089,
+      "var_12m": null,
+      "var_acumulada": 0.0
+    },
+    {
+      "data": "1985-12-31",
+      "cambio": 0.105,
+      "var_12m": null,
+      "var_acumulada": 17.98
+    },
+    {
+      "data": "1986-12-31",
+      "cambio": 0.122,
+      "var_12m": null,
+      "var_acumulada": 37.08
+    },
+    {
+      "data": "1987-12-31",
+      "cambio": 0.15,
+      "var_12m": null,
+      "var_acumulada": 68.54
+    },
+    {
+      "data": "1988-12-31",
+      "cambio": 0.342,
+      "var_12m": null,
+      "var_acumulada": 284.27
+    },
+    {
+      "data": "1989-12-31",
+      "cambio": 0.618,
+      "var_12m": null,
+      "var_acumulada": 594.38
+    },
+    {
+      "data": "1990-12-31",
+      "cambio": 1.068,
+      "var_12m": null,
+      "var_acumulada": 1100.0
+    },
+    {
+      "data": "1991-12-31",
+      "cambio": 1.289,
+      "var_12m": null,
+      "var_acumulada": 1348.31
+    },
+    {
+      "data": "1992-12-31",
+      "cambio": 2.174,
+      "var_12m": null,
+      "var_acumulada": 2342.7
+    },
+    {
+      "data": "1993-12-31",
+      "cambio": 1.784,
+      "var_12m": null,
+      "var_acumulada": 1904.49
+    },
+    {
+      "data": "1994-07-31",
+      "cambio": 0.94,
+      "var_12m": null,
+      "var_acumulada": 956.18
+    },
+    {
+      "data": "1994-08-31",
+      "cambio": 0.889,
+      "var_12m": null,
+      "var_acumulada": 898.88
+    },
+    {
+      "data": "1994-09-30",
+      "cambio": 0.853,
+      "var_12m": 858.43,
+      "var_acumulada": 858.43
+    },
+    {
+      "data": "1994-10-31",
+      "cambio": 0.846,
+      "var_12m": 705.71,
+      "var_acumulada": 850.56
+    },
+    {
+      "data": "1994-11-30",
+      "cambio": 0.845,
+      "var_12m": 592.62,
+      "var_acumulada": 849.44
+    },
+    {
+      "data": "1994-12-31",
+      "cambio": 0.846,
+      "var_12m": 464.0,
+      "var_acumulada": 850.56
+    },
+    {
+      "data": "1995-01-31",
+      "cambio": 0.842,
+      "var_12m": 146.2,
+      "var_acumulada": 846.07
+    },
+    {
+      "data": "1995-02-28",
+      "cambio": 0.8515,
+      "var_12m": 37.78,
+      "var_acumulada": 856.74
+    },
+    {
+      "data": "1995-03-31",
+      "cambio": 0.896,
+      "var_12m": -16.1,
+      "var_acumulada": 906.74
+    },
+    {
+      "data": "1995-04-30",
+      "cambio": 0.913,
+      "var_12m": -29.17,
+      "var_acumulada": 925.84
+    },
+    {
+      "data": "1995-05-31",
+      "cambio": 0.906,
+      "var_12m": -58.33,
+      "var_acumulada": 917.98
+    },
+    {
+      "data": "1995-06-30",
+      "cambio": 0.922,
+      "var_12m": -48.32,
+      "var_acumulada": 935.96
+    },
+    {
+      "data": "1995-07-31",
+      "cambio": 0.936,
+      "var_12m": -0.43,
+      "var_acumulada": 951.69
+    },
+    {
+      "data": "1995-08-31",
+      "cambio": 0.951,
+      "var_12m": 6.97,
+      "var_acumulada": 968.54
+    },
+    {
+      "data": "1995-09-30",
+      "cambio": 0.954,
+      "var_12m": 11.84,
+      "var_acumulada": 971.91
+    },
+    {
+      "data": "1995-10-31",
+      "cambio": 0.9619,
+      "var_12m": 13.7,
+      "var_acumulada": 980.79
+    },
+    {
+      "data": "1995-11-30",
+      "cambio": 0.9666,
+      "var_12m": 14.39,
+      "var_acumulada": 986.07
+    },
+    {
+      "data": "1995-12-31",
+      "cambio": 0.9725,
+      "var_12m": 14.95,
+      "var_acumulada": 992.7
+    },
+    {
+      "data": "1996-01-31",
+      "cambio": 0.9786,
+      "var_12m": 16.22,
+      "var_acumulada": 999.55
+    },
+    {
+      "data": "1996-02-29",
+      "cambio": 0.9842,
+      "var_12m": 15.58,
+      "var_acumulada": 1005.84
+    },
+    {
+      "data": "1996-03-31",
+      "cambio": 0.988,
+      "var_12m": 10.27,
+      "var_acumulada": 1010.11
+    },
+    {
+      "data": "1996-04-30",
+      "cambio": 0.9925,
+      "var_12m": 8.71,
+      "var_acumulada": 1015.17
+    },
+    {
+      "data": "1996-05-31",
+      "cambio": 0.9984,
+      "var_12m": 10.2,
+      "var_acumulada": 1021.8
+    },
+    {
+      "data": "1996-06-30",
+      "cambio": 1.0044,
+      "var_12m": 8.94,
+      "var_acumulada": 1028.54
+    },
+    {
+      "data": "1996-07-31",
+      "cambio": 1.0112,
+      "var_12m": 8.03,
+      "var_acumulada": 1036.18
+    },
+    {
+      "data": "1996-08-31",
+      "cambio": 1.0169,
+      "var_12m": 6.93,
+      "var_acumulada": 1042.58
+    },
+    {
+      "data": "1996-09-30",
+      "cambio": 1.0215,
+      "var_12m": 7.08,
+      "var_acumulada": 1047.75
+    },
+    {
+      "data": "1996-10-31",
+      "cambio": 1.0276,
+      "var_12m": 6.83,
+      "var_acumulada": 1054.61
+    },
+    {
+      "data": "1996-11-30",
+      "cambio": 1.0332,
+      "var_12m": 6.89,
+      "var_acumulada": 1060.9
+    },
+    {
+      "data": "1996-12-31",
+      "cambio": 1.0394,
+      "var_12m": 6.88,
+      "var_acumulada": 1067.87
+    },
+    {
+      "data": "1997-01-31",
+      "cambio": 1.0461,
+      "var_12m": 6.9,
+      "var_acumulada": 1075.39
+    },
+    {
+      "data": "1997-02-28",
+      "cambio": 1.0515,
+      "var_12m": 6.84,
+      "var_acumulada": 1081.46
+    },
+    {
+      "data": "1997-03-31",
+      "cambio": 1.0593,
+      "var_12m": 7.22,
+      "var_acumulada": 1090.22
+    },
+    {
+      "data": "1997-04-30",
+      "cambio": 1.0638,
+      "var_12m": 7.18,
+      "var_acumulada": 1095.28
+    },
+    {
+      "data": "1997-05-31",
+      "cambio": 1.0717,
+      "var_12m": 7.34,
+      "var_acumulada": 1104.16
+    },
+    {
+      "data": "1997-06-30",
+      "cambio": 1.0769,
+      "var_12m": 7.22,
+      "var_acumulada": 1110.0
+    },
+    {
+      "data": "1997-07-31",
+      "cambio": 1.0834,
+      "var_12m": 7.14,
+      "var_acumulada": 1117.3
+    },
+    {
+      "data": "1997-08-31",
+      "cambio": 1.0916,
+      "var_12m": 7.35,
+      "var_acumulada": 1126.52
+    },
+    {
+      "data": "1997-09-30",
+      "cambio": 1.0964,
+      "var_12m": 7.33,
+      "var_acumulada": 1131.91
+    },
+    {
+      "data": "1997-10-31",
+      "cambio": 1.1031,
+      "var_12m": 7.35,
+      "var_acumulada": 1139.44
+    },
+    {
+      "data": "1997-11-30",
+      "cambio": 1.1098,
+      "var_12m": 7.41,
+      "var_acumulada": 1146.97
+    },
+    {
+      "data": "1997-12-31",
+      "cambio": 1.1164,
+      "var_12m": 7.41,
+      "var_acumulada": 1154.38
+    },
+    {
+      "data": "1998-01-31",
+      "cambio": 1.1237,
+      "var_12m": 7.42,
+      "var_acumulada": 1162.58
+    },
+    {
+      "data": "1998-02-28",
+      "cambio": 1.1304,
+      "var_12m": 7.5,
+      "var_acumulada": 1170.11
+    },
+    {
+      "data": "1998-03-31",
+      "cambio": 1.1374,
+      "var_12m": 7.37,
+      "var_acumulada": 1177.98
+    },
+    {
+      "data": "1998-04-30",
+      "cambio": 1.1443,
+      "var_12m": 7.57,
+      "var_acumulada": 1185.73
+    },
+    {
+      "data": "1998-05-31",
+      "cambio": 1.1505,
+      "var_12m": 7.35,
+      "var_acumulada": 1192.7
+    },
+    {
+      "data": "1998-06-30",
+      "cambio": 1.1569,
+      "var_12m": 7.43,
+      "var_acumulada": 1199.89
+    },
+    {
+      "data": "1998-07-31",
+      "cambio": 1.1634,
+      "var_12m": 7.38,
+      "var_acumulada": 1207.19
+    },
+    {
+      "data": "1998-08-31",
+      "cambio": 1.1769,
+      "var_12m": 7.81,
+      "var_acumulada": 1222.36
+    },
+    {
+      "data": "1998-09-30",
+      "cambio": 1.1856,
+      "var_12m": 8.14,
+      "var_acumulada": 1232.13
+    },
+    {
+      "data": "1998-10-31",
+      "cambio": 1.1932,
+      "var_12m": 8.17,
+      "var_acumulada": 1240.67
+    },
+    {
+      "data": "1998-11-30",
+      "cambio": 1.2012,
+      "var_12m": 8.24,
+      "var_acumulada": 1249.66
+    },
+    {
+      "data": "1998-12-31",
+      "cambio": 1.2087,
+      "var_12m": 8.27,
+      "var_acumulada": 1258.09
+    },
+    {
+      "data": "1999-01-31",
+      "cambio": 1.9832,
+      "var_12m": 76.49,
+      "var_acumulada": 2128.31
+    },
+    {
+      "data": "1999-02-28",
+      "cambio": 2.0648,
+      "var_12m": 82.66,
+      "var_acumulada": 2220.0
+    },
+    {
+      "data": "1999-03-31",
+      "cambio": 1.722,
+      "var_12m": 51.4,
+      "var_acumulada": 1834.83
+    },
+    {
+      "data": "1999-04-30",
+      "cambio": 1.6607,
+      "var_12m": 45.13,
+      "var_acumulada": 1765.96
+    },
+    {
+      "data": "1999-05-31",
+      "cambio": 1.724,
+      "var_12m": 49.85,
+      "var_acumulada": 1837.08
+    },
+    {
+      "data": "1999-06-30",
+      "cambio": 1.7695,
+      "var_12m": 52.95,
+      "var_acumulada": 1888.2
+    },
+    {
+      "data": "1999-07-31",
+      "cambio": 1.7892,
+      "var_12m": 53.79,
+      "var_acumulada": 1910.34
+    },
+    {
+      "data": "1999-08-31",
+      "cambio": 1.9159,
+      "var_12m": 62.79,
+      "var_acumulada": 2052.7
+    },
+    {
+      "data": "1999-09-30",
+      "cambio": 1.9223,
+      "var_12m": 62.14,
+      "var_acumulada": 2059.89
+    },
+    {
+      "data": "1999-10-31",
+      "cambio": 1.953,
+      "var_12m": 63.68,
+      "var_acumulada": 2094.38
+    },
+    {
+      "data": "1999-11-30",
+      "cambio": 1.9227,
+      "var_12m": 60.06,
+      "var_acumulada": 2060.34
+    },
+    {
+      "data": "1999-12-31",
+      "cambio": 1.789,
+      "var_12m": 48.01,
+      "var_acumulada": 1910.11
+    },
+    {
+      "data": "2000-01-31",
+      "cambio": 1.8024,
+      "var_12m": -9.12,
+      "var_acumulada": 1925.17
+    },
+    {
+      "data": "2000-02-29",
+      "cambio": 1.7685,
+      "var_12m": -14.35,
+      "var_acumulada": 1887.08
+    },
+    {
+      "data": "2000-03-31",
+      "cambio": 1.7473,
+      "var_12m": 1.47,
+      "var_acumulada": 1863.26
+    },
+    {
+      "data": "2000-04-30",
+      "cambio": 1.8067,
+      "var_12m": 8.79,
+      "var_acumulada": 1930.0
+    },
+    {
+      "data": "2000-05-31",
+      "cambio": 1.8266,
+      "var_12m": 5.95,
+      "var_acumulada": 1952.36
+    },
+    {
+      "data": "2000-06-30",
+      "cambio": 1.8,
+      "var_12m": 1.72,
+      "var_acumulada": 1922.47
+    },
+    {
+      "data": "2000-07-31",
+      "cambio": 1.7748,
+      "var_12m": -0.8,
+      "var_acumulada": 1894.16
+    },
+    {
+      "data": "2000-08-31",
+      "cambio": 1.8234,
+      "var_12m": -4.83,
+      "var_acumulada": 1948.76
+    },
+    {
+      "data": "2000-09-30",
+      "cambio": 1.8437,
+      "var_12m": -4.09,
+      "var_acumulada": 1971.57
+    },
+    {
+      "data": "2000-10-31",
+      "cambio": 1.909,
+      "var_12m": -2.25,
+      "var_acumulada": 2044.94
+    },
+    {
+      "data": "2000-11-30",
+      "cambio": 1.9596,
+      "var_12m": 1.92,
+      "var_acumulada": 2101.8
+    },
+    {
+      "data": "2000-12-31",
+      "cambio": 1.9554,
+      "var_12m": 9.3,
+      "var_acumulada": 2097.08
+    },
+    {
+      "data": "2001-01-31",
+      "cambio": 1.9711,
+      "var_12m": 9.36,
+      "var_acumulada": 2114.72
+    },
+    {
+      "data": "2001-02-28",
+      "cambio": 2.0452,
+      "var_12m": 15.65,
+      "var_acumulada": 2197.98
+    },
+    {
+      "data": "2001-03-31",
+      "cambio": 2.1616,
+      "var_12m": 23.71,
+      "var_acumulada": 2328.76
+    },
+    {
+      "data": "2001-04-30",
+      "cambio": 2.1847,
+      "var_12m": 20.92,
+      "var_acumulada": 2354.72
+    },
+    {
+      "data": "2001-05-31",
+      "cambio": 2.36,
+      "var_12m": 29.2,
+      "var_acumulada": 2551.69
+    },
+    {
+      "data": "2001-06-30",
+      "cambio": 2.3049,
+      "var_12m": 28.05,
+      "var_acumulada": 2489.78
+    },
+    {
+      "data": "2001-07-31",
+      "cambio": 2.4313,
+      "var_12m": 36.99,
+      "var_acumulada": 2631.8
+    },
+    {
+      "data": "2001-08-31",
+      "cambio": 2.5517,
+      "var_12m": 39.94,
+      "var_acumulada": 2767.08
+    },
+    {
+      "data": "2001-09-30",
+      "cambio": 2.6713,
+      "var_12m": 44.89,
+      "var_acumulada": 2901.46
+    },
+    {
+      "data": "2001-10-31",
+      "cambio": 2.7071,
+      "var_12m": 41.81,
+      "var_acumulada": 2941.69
+    },
+    {
+      "data": "2001-11-30",
+      "cambio": 2.5287,
+      "var_12m": 29.04,
+      "var_acumulada": 2741.24
+    },
+    {
+      "data": "2001-12-31",
+      "cambio": 2.3204,
+      "var_12m": 18.67,
+      "var_acumulada": 2507.19
+    },
+    {
+      "data": "2002-01-31",
+      "cambio": 2.4183,
+      "var_12m": 22.69,
+      "var_acumulada": 2617.19
+    },
+    {
+      "data": "2002-02-28",
+      "cambio": 2.3482,
+      "var_12m": 14.82,
+      "var_acumulada": 2538.43
+    },
+    {
+      "data": "2002-03-31",
+      "cambio": 2.3236,
+      "var_12m": 7.49,
+      "var_acumulada": 2510.79
+    },
+    {
+      "data": "2002-04-30",
+      "cambio": 2.3625,
+      "var_12m": 8.14,
+      "var_acumulada": 2554.49
+    },
+    {
+      "data": "2002-05-31",
+      "cambio": 2.522,
+      "var_12m": 6.86,
+      "var_acumulada": 2733.71
+    },
+    {
+      "data": "2002-06-30",
+      "cambio": 2.8444,
+      "var_12m": 23.41,
+      "var_acumulada": 3095.96
+    },
+    {
+      "data": "2002-07-31",
+      "cambio": 3.4285,
+      "var_12m": 41.02,
+      "var_acumulada": 3752.25
+    },
+    {
+      "data": "2002-08-31",
+      "cambio": 3.0223,
+      "var_12m": 18.44,
+      "var_acumulada": 3295.84
+    },
+    {
+      "data": "2002-09-30",
+      "cambio": 3.8949,
+      "var_12m": 45.81,
+      "var_acumulada": 4276.29
+    },
+    {
+      "data": "2002-10-31",
+      "cambio": 3.645,
+      "var_12m": 34.65,
+      "var_acumulada": 3995.51
+    },
+    {
+      "data": "2002-11-30",
+      "cambio": 3.6365,
+      "var_12m": 43.81,
+      "var_acumulada": 3985.96
+    },
+    {
+      "data": "2002-12-31",
+      "cambio": 3.5333,
+      "var_12m": 52.27,
+      "var_acumulada": 3870.0
+    },
+    {
+      "data": "2003-01-31",
+      "cambio": 3.5258,
+      "var_12m": 45.8,
+      "var_acumulada": 3861.57
+    },
+    {
+      "data": "2003-02-28",
+      "cambio": 3.5632,
+      "var_12m": 51.74,
+      "var_acumulada": 3903.6
+    },
+    {
+      "data": "2003-03-31",
+      "cambio": 3.3531,
+      "var_12m": 44.31,
+      "var_acumulada": 3667.53
+    },
+    {
+      "data": "2003-04-30",
+      "cambio": 2.8898,
+      "var_12m": 22.32,
+      "var_acumulada": 3146.97
+    },
+    {
+      "data": "2003-05-31",
+      "cambio": 2.9656,
+      "var_12m": 17.59,
+      "var_acumulada": 3232.13
+    },
+    {
+      "data": "2003-06-30",
+      "cambio": 2.872,
+      "var_12m": 0.97,
+      "var_acumulada": 3126.97
+    },
+    {
+      "data": "2003-07-31",
+      "cambio": 2.9655,
+      "var_12m": -13.5,
+      "var_acumulada": 3232.02
+    },
+    {
+      "data": "2003-08-31",
+      "cambio": 2.9665,
+      "var_12m": -1.85,
+      "var_acumulada": 3233.15
+    },
+    {
+      "data": "2003-09-30",
+      "cambio": 2.9234,
+      "var_12m": -24.94,
+      "var_acumulada": 3184.72
+    },
+    {
+      "data": "2003-10-31",
+      "cambio": 2.8562,
+      "var_12m": -21.64,
+      "var_acumulada": 3109.21
+    },
+    {
+      "data": "2003-11-30",
+      "cambio": 2.9494,
+      "var_12m": -18.89,
+      "var_acumulada": 3213.93
+    },
+    {
+      "data": "2003-12-31",
+      "cambio": 2.8892,
+      "var_12m": -18.23,
+      "var_acumulada": 3146.29
+    },
+    {
+      "data": "2004-01-31",
+      "cambio": 2.9409,
+      "var_12m": -16.59,
+      "var_acumulada": 3204.38
+    },
+    {
+      "data": "2004-02-29",
+      "cambio": 2.9138,
+      "var_12m": -18.23,
+      "var_acumulada": 3173.93
+    },
+    {
+      "data": "2004-03-31",
+      "cambio": 2.9086,
+      "var_12m": -13.26,
+      "var_acumulada": 3168.09
+    },
+    {
+      "data": "2004-04-30",
+      "cambio": 2.9447,
+      "var_12m": 1.9,
+      "var_acumulada": 3208.65
+    },
+    {
+      "data": "2004-05-31",
+      "cambio": 3.1291,
+      "var_12m": 5.51,
+      "var_acumulada": 3415.84
+    },
+    {
+      "data": "2004-06-30",
+      "cambio": 3.1075,
+      "var_12m": 8.2,
+      "var_acumulada": 3391.57
+    },
+    {
+      "data": "2004-07-31",
+      "cambio": 3.0268,
+      "var_12m": 2.07,
+      "var_acumulada": 3300.9
+    },
+    {
+      "data": "2004-08-31",
+      "cambio": 2.9338,
+      "var_12m": -1.1,
+      "var_acumulada": 3196.4
+    },
+    {
+      "data": "2004-09-30",
+      "cambio": 2.8586,
+      "var_12m": -2.22,
+      "var_acumulada": 3111.91
+    },
+    {
+      "data": "2004-10-31",
+      "cambio": 2.8565,
+      "var_12m": 0.01,
+      "var_acumulada": 3109.55
+    },
+    {
+      "data": "2004-11-30",
+      "cambio": 2.7307,
+      "var_12m": -7.42,
+      "var_acumulada": 2968.2
+    },
+    {
+      "data": "2004-12-31",
+      "cambio": 2.6544,
+      "var_12m": -8.13,
+      "var_acumulada": 2882.47
+    },
+    {
+      "data": "2005-01-31",
+      "cambio": 2.6248,
+      "var_12m": -10.75,
+      "var_acumulada": 2849.21
+    },
+    {
+      "data": "2005-02-28",
+      "cambio": 2.595,
+      "var_12m": -10.94,
+      "var_acumulada": 2815.73
+    },
+    {
+      "data": "2005-03-31",
+      "cambio": 2.6662,
+      "var_12m": -8.33,
+      "var_acumulada": 2895.73
+    },
+    {
+      "data": "2005-04-30",
+      "cambio": 2.5313,
+      "var_12m": -14.04,
+      "var_acumulada": 2744.16
+    },
+    {
+      "data": "2005-05-31",
+      "cambio": 2.4038,
+      "var_12m": -23.18,
+      "var_acumulada": 2600.9
+    },
+    {
+      "data": "2005-06-30",
+      "cambio": 2.3504,
+      "var_12m": -24.36,
+      "var_acumulada": 2540.9
+    },
+    {
+      "data": "2005-07-31",
+      "cambio": 2.3905,
+      "var_12m": -21.02,
+      "var_acumulada": 2585.96
+    },
+    {
+      "data": "2005-08-31",
+      "cambio": 2.3637,
+      "var_12m": -19.43,
+      "var_acumulada": 2555.84
+    },
+    {
+      "data": "2005-09-30",
+      "cambio": 2.2222,
+      "var_12m": -22.26,
+      "var_acumulada": 2396.85
+    },
+    {
+      "data": "2005-10-31",
+      "cambio": 2.2543,
+      "var_12m": -21.08,
+      "var_acumulada": 2432.92
+    },
+    {
+      "data": "2005-11-30",
+      "cambio": 2.207,
+      "var_12m": -19.18,
+      "var_acumulada": 2379.78
+    },
+    {
+      "data": "2005-12-31",
+      "cambio": 2.3407,
+      "var_12m": -11.82,
+      "var_acumulada": 2530.0
+    },
+    {
+      "data": "2006-01-31",
+      "cambio": 2.216,
+      "var_12m": -15.57,
+      "var_acumulada": 2389.89
+    },
+    {
+      "data": "2006-02-28",
+      "cambio": 2.1355,
+      "var_12m": -17.71,
+      "var_acumulada": 2299.44
+    },
+    {
+      "data": "2006-03-31",
+      "cambio": 2.1724,
+      "var_12m": -18.52,
+      "var_acumulada": 2340.9
+    },
+    {
+      "data": "2006-04-30",
+      "cambio": 2.0892,
+      "var_12m": -17.47,
+      "var_acumulada": 2247.42
+    },
+    {
+      "data": "2006-05-31",
+      "cambio": 2.3005,
+      "var_12m": -4.3,
+      "var_acumulada": 2484.83
+    },
+    {
+      "data": "2006-06-30",
+      "cambio": 2.1643,
+      "var_12m": -7.92,
+      "var_acumulada": 2331.8
+    },
+    {
+      "data": "2006-07-31",
+      "cambio": 2.1762,
+      "var_12m": -8.96,
+      "var_acumulada": 2345.17
+    },
+    {
+      "data": "2006-08-31",
+      "cambio": 2.1388,
+      "var_12m": -9.51,
+      "var_acumulada": 2303.15
+    },
+    {
+      "data": "2006-09-30",
+      "cambio": 2.1742,
+      "var_12m": -2.16,
+      "var_acumulada": 2342.92
+    },
+    {
+      "data": "2006-10-31",
+      "cambio": 2.143,
+      "var_12m": -4.94,
+      "var_acumulada": 2307.87
+    },
+    {
+      "data": "2006-11-30",
+      "cambio": 2.1668,
+      "var_12m": -1.82,
+      "var_acumulada": 2334.61
+    },
+    {
+      "data": "2006-12-31",
+      "cambio": 2.138,
+      "var_12m": -8.66,
+      "var_acumulada": 2302.25
+    },
+    {
+      "data": "2007-01-31",
+      "cambio": 2.1247,
+      "var_12m": -4.12,
+      "var_acumulada": 2287.3
+    },
+    {
+      "data": "2007-02-28",
+      "cambio": 2.1182,
+      "var_12m": -0.81,
+      "var_acumulada": 2280.0
+    },
+    {
+      "data": "2007-03-31",
+      "cambio": 2.0504,
+      "var_12m": -5.62,
+      "var_acumulada": 2203.82
+    },
+    {
+      "data": "2007-04-30",
+      "cambio": 2.0339,
+      "var_12m": -2.65,
+      "var_acumulada": 2185.28
+    },
+    {
+      "data": "2007-05-31",
+      "cambio": 1.9289,
+      "var_12m": -16.15,
+      "var_acumulada": 2067.3
+    },
+    {
+      "data": "2007-06-30",
+      "cambio": 1.9262,
+      "var_12m": -11.0,
+      "var_acumulada": 2064.27
+    },
+    {
+      "data": "2007-07-31",
+      "cambio": 1.8776,
+      "var_12m": -13.72,
+      "var_acumulada": 2009.66
+    },
+    {
+      "data": "2007-08-31",
+      "cambio": 1.962,
+      "var_12m": -8.27,
+      "var_acumulada": 2104.49
+    },
+    {
+      "data": "2007-09-30",
+      "cambio": 1.8389,
+      "var_12m": -15.42,
+      "var_acumulada": 1966.18
+    },
+    {
+      "data": "2007-10-31",
+      "cambio": 1.744,
+      "var_12m": -18.62,
+      "var_acumulada": 1859.55
+    },
+    {
+      "data": "2007-11-30",
+      "cambio": 1.7837,
+      "var_12m": -17.68,
+      "var_acumulada": 1904.16
+    },
+    {
+      "data": "2007-12-31",
+      "cambio": 1.7713,
+      "var_12m": -17.15,
+      "var_acumulada": 1890.22
+    },
+    {
+      "data": "2008-01-31",
+      "cambio": 1.7603,
+      "var_12m": -17.15,
+      "var_acumulada": 1877.87
+    },
+    {
+      "data": "2008-02-29",
+      "cambio": 1.6833,
+      "var_12m": -20.53,
+      "var_acumulada": 1791.35
+    },
+    {
+      "data": "2008-03-31",
+      "cambio": 1.7491,
+      "var_12m": -14.69,
+      "var_acumulada": 1865.28
+    },
+    {
+      "data": "2008-04-30",
+      "cambio": 1.6872,
+      "var_12m": -17.05,
+      "var_acumulada": 1795.73
+    },
+    {
+      "data": "2008-05-31",
+      "cambio": 1.6294,
+      "var_12m": -15.53,
+      "var_acumulada": 1730.79
+    },
+    {
+      "data": "2008-06-30",
+      "cambio": 1.5919,
+      "var_12m": -17.36,
+      "var_acumulada": 1688.65
+    },
+    {
+      "data": "2008-07-31",
+      "cambio": 1.5666,
+      "var_12m": -16.56,
+      "var_acumulada": 1660.22
+    },
+    {
+      "data": "2008-08-31",
+      "cambio": 1.6344,
+      "var_12m": -16.7,
+      "var_acumulada": 1736.4
+    },
+    {
+      "data": "2008-09-30",
+      "cambio": 1.9143,
+      "var_12m": 4.1,
+      "var_acumulada": 2050.9
+    },
+    {
+      "data": "2008-10-31",
+      "cambio": 2.1153,
+      "var_12m": 21.29,
+      "var_acumulada": 2276.74
+    },
+    {
+      "data": "2008-11-30",
+      "cambio": 2.3331,
+      "var_12m": 30.8,
+      "var_acumulada": 2521.46
+    },
+    {
+      "data": "2008-12-31",
+      "cambio": 2.337,
+      "var_12m": 31.94,
+      "var_acumulada": 2525.84
+    },
+    {
+      "data": "2009-01-31",
+      "cambio": 2.3162,
+      "var_12m": 31.58,
+      "var_acumulada": 2502.47
+    },
+    {
+      "data": "2009-02-28",
+      "cambio": 2.3784,
+      "var_12m": 41.29,
+      "var_acumulada": 2572.36
+    },
+    {
+      "data": "2009-03-31",
+      "cambio": 2.3152,
+      "var_12m": 32.37,
+      "var_acumulada": 2501.35
+    },
+    {
+      "data": "2009-04-30",
+      "cambio": 2.1783,
+      "var_12m": 29.11,
+      "var_acumulada": 2347.53
+    },
+    {
+      "data": "2009-05-31",
+      "cambio": 1.973,
+      "var_12m": 21.09,
+      "var_acumulada": 2116.85
+    },
+    {
+      "data": "2009-06-30",
+      "cambio": 1.9516,
+      "var_12m": 22.6,
+      "var_acumulada": 2092.81
+    },
+    {
+      "data": "2009-07-31",
+      "cambio": 1.8726,
+      "var_12m": 19.53,
+      "var_acumulada": 2004.04
+    },
+    {
+      "data": "2009-08-31",
+      "cambio": 1.8864,
+      "var_12m": 15.42,
+      "var_acumulada": 2019.55
+    },
+    {
+      "data": "2009-09-30",
+      "cambio": 1.7781,
+      "var_12m": -7.11,
+      "var_acumulada": 1897.87
+    },
+    {
+      "data": "2009-10-31",
+      "cambio": 1.744,
+      "var_12m": -17.55,
+      "var_acumulada": 1859.55
+    },
+    {
+      "data": "2009-11-30",
+      "cambio": 1.7505,
+      "var_12m": -24.97,
+      "var_acumulada": 1866.85
+    },
+    {
+      "data": "2009-12-31",
+      "cambio": 1.7412,
+      "var_12m": -25.49,
+      "var_acumulada": 1856.4
+    },
+    {
+      "data": "2010-01-31",
+      "cambio": 1.8748,
+      "var_12m": -19.06,
+      "var_acumulada": 2006.52
+    },
+    {
+      "data": "2010-02-28",
+      "cambio": 1.811,
+      "var_12m": -23.86,
+      "var_acumulada": 1934.83
+    },
+    {
+      "data": "2010-03-31",
+      "cambio": 1.781,
+      "var_12m": -23.07,
+      "var_acumulada": 1901.12
+    },
+    {
+      "data": "2010-04-30",
+      "cambio": 1.7306,
+      "var_12m": -20.55,
+      "var_acumulada": 1844.49
+    },
+    {
+      "data": "2010-05-31",
+      "cambio": 1.8167,
+      "var_12m": -7.92,
+      "var_acumulada": 1941.24
+    },
+    {
+      "data": "2010-06-30",
+      "cambio": 1.8015,
+      "var_12m": -7.69,
+      "var_acumulada": 1924.16
+    },
+    {
+      "data": "2010-07-31",
+      "cambio": 1.7572,
+      "var_12m": -6.16,
+      "var_acumulada": 1874.38
+    },
+    {
+      "data": "2010-08-31",
+      "cambio": 1.756,
+      "var_12m": -6.91,
+      "var_acumulada": 1873.03
+    },
+    {
+      "data": "2010-09-30",
+      "cambio": 1.6942,
+      "var_12m": -4.72,
+      "var_acumulada": 1803.6
+    },
+    {
+      "data": "2010-10-31",
+      "cambio": 1.7014,
+      "var_12m": -2.44,
+      "var_acumulada": 1811.69
+    },
+    {
+      "data": "2010-11-30",
+      "cambio": 1.7161,
+      "var_12m": -1.97,
+      "var_acumulada": 1828.2
+    },
+    {
+      "data": "2010-12-31",
+      "cambio": 1.6662,
+      "var_12m": -4.31,
+      "var_acumulada": 1772.13
+    },
+    {
+      "data": "2011-01-31",
+      "cambio": 1.6734,
+      "var_12m": -10.74,
+      "var_acumulada": 1780.22
+    },
+    {
+      "data": "2011-02-28",
+      "cambio": 1.6612,
+      "var_12m": -8.27,
+      "var_acumulada": 1766.52
+    },
+    {
+      "data": "2011-03-31",
+      "cambio": 1.6287,
+      "var_12m": -8.55,
+      "var_acumulada": 1730.0
+    },
+    {
+      "data": "2011-04-30",
+      "cambio": 1.5733,
+      "var_12m": -9.09,
+      "var_acumulada": 1667.75
+    },
+    {
+      "data": "2011-05-31",
+      "cambio": 1.5799,
+      "var_12m": -13.03,
+      "var_acumulada": 1675.17
+    },
+    {
+      "data": "2011-06-30",
+      "cambio": 1.5611,
+      "var_12m": -13.34,
+      "var_acumulada": 1654.04
+    },
+    {
+      "data": "2011-07-31",
+      "cambio": 1.5563,
+      "var_12m": -11.43,
+      "var_acumulada": 1648.65
+    },
+    {
+      "data": "2011-08-31",
+      "cambio": 1.5872,
+      "var_12m": -9.61,
+      "var_acumulada": 1683.37
+    },
+    {
+      "data": "2011-09-30",
+      "cambio": 1.8544,
+      "var_12m": 9.46,
+      "var_acumulada": 1983.6
+    },
+    {
+      "data": "2011-10-31",
+      "cambio": 1.6885,
+      "var_12m": -0.76,
+      "var_acumulada": 1797.19
+    },
+    {
+      "data": "2011-11-30",
+      "cambio": 1.8109,
+      "var_12m": 5.52,
+      "var_acumulada": 1934.72
+    },
+    {
+      "data": "2011-12-31",
+      "cambio": 1.8758,
+      "var_12m": 12.58,
+      "var_acumulada": 2007.64
+    },
+    {
+      "data": "2012-01-31",
+      "cambio": 1.7391,
+      "var_12m": 3.93,
+      "var_acumulada": 1854.04
+    },
+    {
+      "data": "2012-02-29",
+      "cambio": 1.7092,
+      "var_12m": 2.89,
+      "var_acumulada": 1820.45
+    },
+    {
+      "data": "2012-03-31",
+      "cambio": 1.8221,
+      "var_12m": 11.87,
+      "var_acumulada": 1947.3
+    },
+    {
+      "data": "2012-04-30",
+      "cambio": 1.8918,
+      "var_12m": 20.24,
+      "var_acumulada": 2025.62
+    },
+    {
+      "data": "2012-05-31",
+      "cambio": 2.0223,
+      "var_12m": 28.0,
+      "var_acumulada": 2172.25
+    },
+    {
+      "data": "2012-06-30",
+      "cambio": 2.0213,
+      "var_12m": 29.48,
+      "var_acumulada": 2171.12
+    },
+    {
+      "data": "2012-07-31",
+      "cambio": 2.0499,
+      "var_12m": 31.72,
+      "var_acumulada": 2203.26
+    },
+    {
+      "data": "2012-08-31",
+      "cambio": 2.0372,
+      "var_12m": 28.35,
+      "var_acumulada": 2188.99
+    },
+    {
+      "data": "2012-09-30",
+      "cambio": 2.0306,
+      "var_12m": 9.5,
+      "var_acumulada": 2181.57
+    },
+    {
+      "data": "2012-10-31",
+      "cambio": 2.0313,
+      "var_12m": 20.3,
+      "var_acumulada": 2182.36
+    },
+    {
+      "data": "2012-11-30",
+      "cambio": 2.1074,
+      "var_12m": 16.37,
+      "var_acumulada": 2267.87
+    },
+    {
+      "data": "2012-12-31",
+      "cambio": 2.0435,
+      "var_12m": 8.94,
+      "var_acumulada": 2196.07
+    },
+    {
+      "data": "2013-01-31",
+      "cambio": 1.9883,
+      "var_12m": 14.33,
+      "var_acumulada": 2134.04
+    },
+    {
+      "data": "2013-02-28",
+      "cambio": 1.9754,
+      "var_12m": 15.57,
+      "var_acumulada": 2119.55
+    },
+    {
+      "data": "2013-03-31",
+      "cambio": 2.0138,
+      "var_12m": 10.52,
+      "var_acumulada": 2162.7
+    },
+    {
+      "data": "2013-04-30",
+      "cambio": 2.0017,
+      "var_12m": 5.81,
+      "var_acumulada": 2149.1
+    },
+    {
+      "data": "2013-05-31",
+      "cambio": 2.1319,
+      "var_12m": 5.42,
+      "var_acumulada": 2295.39
+    },
+    {
+      "data": "2013-06-30",
+      "cambio": 2.2156,
+      "var_12m": 9.61,
+      "var_acumulada": 2389.44
+    },
+    {
+      "data": "2013-07-31",
+      "cambio": 2.2903,
+      "var_12m": 11.73,
+      "var_acumulada": 2473.37
+    },
+    {
+      "data": "2013-08-31",
+      "cambio": 2.3725,
+      "var_12m": 16.46,
+      "var_acumulada": 2565.73
+    },
+    {
+      "data": "2013-09-30",
+      "cambio": 2.23,
+      "var_12m": 9.82,
+      "var_acumulada": 2405.62
+    },
+    {
+      "data": "2013-10-31",
+      "cambio": 2.2026,
+      "var_12m": 8.43,
+      "var_acumulada": 2374.83
+    },
+    {
+      "data": "2013-11-30",
+      "cambio": 2.3249,
+      "var_12m": 10.32,
+      "var_acumulada": 2512.25
+    },
+    {
+      "data": "2013-12-31",
+      "cambio": 2.3426,
+      "var_12m": 14.64,
+      "var_acumulada": 2532.13
+    },
+    {
+      "data": "2014-01-31",
+      "cambio": 2.4263,
+      "var_12m": 22.03,
+      "var_acumulada": 2626.18
+    },
+    {
+      "data": "2014-02-28",
+      "cambio": 2.3334,
+      "var_12m": 18.12,
+      "var_acumulada": 2521.8
+    },
+    {
+      "data": "2014-03-31",
+      "cambio": 2.263,
+      "var_12m": 12.37,
+      "var_acumulada": 2442.7
+    },
+    {
+      "data": "2014-04-30",
+      "cambio": 2.236,
+      "var_12m": 11.71,
+      "var_acumulada": 2412.36
+    },
+    {
+      "data": "2014-05-31",
+      "cambio": 2.239,
+      "var_12m": 5.02,
+      "var_acumulada": 2415.73
+    },
+    {
+      "data": "2014-06-30",
+      "cambio": 2.2025,
+      "var_12m": -0.59,
+      "var_acumulada": 2374.72
+    },
+    {
+      "data": "2014-07-31",
+      "cambio": 2.2674,
+      "var_12m": -1.0,
+      "var_acumulada": 2447.64
+    },
+    {
+      "data": "2014-08-31",
+      "cambio": 2.2396,
+      "var_12m": -5.6,
+      "var_acumulada": 2416.4
+    },
+    {
+      "data": "2014-09-30",
+      "cambio": 2.451,
+      "var_12m": 9.91,
+      "var_acumulada": 2653.93
+    },
+    {
+      "data": "2014-10-31",
+      "cambio": 2.4442,
+      "var_12m": 10.97,
+      "var_acumulada": 2646.29
+    },
+    {
+      "data": "2014-11-30",
+      "cambio": 2.5601,
+      "var_12m": 10.12,
+      "var_acumulada": 2776.52
+    },
+    {
+      "data": "2014-12-31",
+      "cambio": 2.6562,
+      "var_12m": 13.39,
+      "var_acumulada": 2884.49
+    },
+    {
+      "data": "2015-01-31",
+      "cambio": 2.6623,
+      "var_12m": 9.73,
+      "var_acumulada": 2891.35
+    },
+    {
+      "data": "2015-02-28",
+      "cambio": 2.8782,
+      "var_12m": 23.35,
+      "var_acumulada": 3133.93
+    },
+    {
+      "data": "2015-03-31",
+      "cambio": 3.208,
+      "var_12m": 41.76,
+      "var_acumulada": 3504.49
+    },
+    {
+      "data": "2015-04-30",
+      "cambio": 2.9936,
+      "var_12m": 33.88,
+      "var_acumulada": 3263.6
+    },
+    {
+      "data": "2015-05-31",
+      "cambio": 3.1788,
+      "var_12m": 41.97,
+      "var_acumulada": 3471.69
+    },
+    {
+      "data": "2015-06-30",
+      "cambio": 3.1026,
+      "var_12m": 40.87,
+      "var_acumulada": 3386.07
+    },
+    {
+      "data": "2015-07-31",
+      "cambio": 3.394,
+      "var_12m": 49.69,
+      "var_acumulada": 3713.48
+    },
+    {
+      "data": "2015-08-31",
+      "cambio": 3.6467,
+      "var_12m": 62.83,
+      "var_acumulada": 3997.42
+    },
+    {
+      "data": "2015-09-30",
+      "cambio": 3.9729,
+      "var_12m": 62.09,
+      "var_acumulada": 4363.93
+    },
+    {
+      "data": "2015-10-31",
+      "cambio": 3.8589,
+      "var_12m": 57.88,
+      "var_acumulada": 4235.84
+    },
+    {
+      "data": "2015-11-30",
+      "cambio": 3.8506,
+      "var_12m": 50.41,
+      "var_acumulada": 4226.52
+    },
+    {
+      "data": "2015-12-31",
+      "cambio": 3.9048,
+      "var_12m": 47.01,
+      "var_acumulada": 4287.42
+    },
+    {
+      "data": "2016-01-31",
+      "cambio": 4.0428,
+      "var_12m": 51.85,
+      "var_acumulada": 4442.47
+    },
+    {
+      "data": "2016-02-29",
+      "cambio": 3.9796,
+      "var_12m": 38.27,
+      "var_acumulada": 4371.46
+    },
+    {
+      "data": "2016-03-31",
+      "cambio": 3.5589,
+      "var_12m": 10.94,
+      "var_acumulada": 3898.76
+    },
+    {
+      "data": "2016-04-30",
+      "cambio": 3.4508,
+      "var_12m": 15.27,
+      "var_acumulada": 3777.3
+    },
+    {
+      "data": "2016-05-31",
+      "cambio": 3.5951,
+      "var_12m": 13.1,
+      "var_acumulada": 3939.44
+    },
+    {
+      "data": "2016-06-30",
+      "cambio": 3.2098,
+      "var_12m": 3.46,
+      "var_acumulada": 3506.52
+    },
+    {
+      "data": "2016-07-31",
+      "cambio": 3.239,
+      "var_12m": -4.57,
+      "var_acumulada": 3539.33
+    },
+    {
+      "data": "2016-08-31",
+      "cambio": 3.2403,
+      "var_12m": -11.14,
+      "var_acumulada": 3540.79
+    },
+    {
+      "data": "2016-09-30",
+      "cambio": 3.2462,
+      "var_12m": -18.29,
+      "var_acumulada": 3547.42
+    },
+    {
+      "data": "2016-10-31",
+      "cambio": 3.1811,
+      "var_12m": -17.56,
+      "var_acumulada": 3474.27
+    },
+    {
+      "data": "2016-11-30",
+      "cambio": 3.3967,
+      "var_12m": -11.79,
+      "var_acumulada": 3716.52
+    },
+    {
+      "data": "2016-12-31",
+      "cambio": 3.2591,
+      "var_12m": -16.54,
+      "var_acumulada": 3561.91
+    },
+    {
+      "data": "2017-01-31",
+      "cambio": 3.127,
+      "var_12m": -22.65,
+      "var_acumulada": 3413.48
+    },
+    {
+      "data": "2017-02-28",
+      "cambio": 3.0993,
+      "var_12m": -22.12,
+      "var_acumulada": 3382.36
+    },
+    {
+      "data": "2017-03-31",
+      "cambio": 3.1684,
+      "var_12m": -10.97,
+      "var_acumulada": 3460.0
+    },
+    {
+      "data": "2017-04-30",
+      "cambio": 3.1984,
+      "var_12m": -7.31,
+      "var_acumulada": 3493.71
+    },
+    {
+      "data": "2017-05-31",
+      "cambio": 3.2437,
+      "var_12m": -9.77,
+      "var_acumulada": 3544.61
+    },
+    {
+      "data": "2017-06-30",
+      "cambio": 3.3082,
+      "var_12m": 3.07,
+      "var_acumulada": 3617.08
+    },
+    {
+      "data": "2017-07-31",
+      "cambio": 3.1307,
+      "var_12m": -3.34,
+      "var_acumulada": 3417.64
+    },
+    {
+      "data": "2017-08-31",
+      "cambio": 3.1471,
+      "var_12m": -2.88,
+      "var_acumulada": 3436.07
+    },
+    {
+      "data": "2017-09-30",
+      "cambio": 3.168,
+      "var_12m": -2.41,
+      "var_acumulada": 3459.55
+    },
+    {
+      "data": "2017-10-31",
+      "cambio": 3.2769,
+      "var_12m": 3.01,
+      "var_acumulada": 3581.91
+    },
+    {
+      "data": "2017-11-30",
+      "cambio": 3.2616,
+      "var_12m": -3.98,
+      "var_acumulada": 3564.72
+    },
+    {
+      "data": "2017-12-31",
+      "cambio": 3.308,
+      "var_12m": 1.5,
+      "var_acumulada": 3616.85
+    },
+    {
+      "data": "2018-01-31",
+      "cambio": 3.1624,
+      "var_12m": 1.13,
+      "var_acumulada": 3453.26
+    },
+    {
+      "data": "2018-02-28",
+      "cambio": 3.2449,
+      "var_12m": 4.7,
+      "var_acumulada": 3545.96
+    },
+    {
+      "data": "2018-03-31",
+      "cambio": 3.3238,
+      "var_12m": 4.9,
+      "var_acumulada": 3634.61
+    },
+    {
+      "data": "2018-04-30",
+      "cambio": 3.4811,
+      "var_12m": 8.84,
+      "var_acumulada": 3811.35
+    },
+    {
+      "data": "2018-05-31",
+      "cambio": 3.737,
+      "var_12m": 15.21,
+      "var_acumulada": 4098.88
+    },
+    {
+      "data": "2018-06-30",
+      "cambio": 3.8558,
+      "var_12m": 16.55,
+      "var_acumulada": 4232.36
+    },
+    {
+      "data": "2018-07-31",
+      "cambio": 3.7549,
+      "var_12m": 19.94,
+      "var_acumulada": 4118.99
+    },
+    {
+      "data": "2018-08-31",
+      "cambio": 4.1353,
+      "var_12m": 31.4,
+      "var_acumulada": 4546.4
+    },
+    {
+      "data": "2018-09-30",
+      "cambio": 4.0039,
+      "var_12m": 26.39,
+      "var_acumulada": 4398.76
+    },
+    {
+      "data": "2018-10-31",
+      "cambio": 3.7177,
+      "var_12m": 13.45,
+      "var_acumulada": 4077.19
+    },
+    {
+      "data": "2018-11-30",
+      "cambio": 3.8633,
+      "var_12m": 18.45,
+      "var_acumulada": 4240.79
+    },
+    {
+      "data": "2018-12-31",
+      "cambio": 3.8748,
+      "var_12m": 17.13,
+      "var_acumulada": 4253.71
+    },
+    {
+      "data": "2019-01-31",
+      "cambio": 3.6519,
+      "var_12m": 15.48,
+      "var_acumulada": 4003.26
+    },
+    {
+      "data": "2019-02-28",
+      "cambio": 3.7385,
+      "var_12m": 15.21,
+      "var_acumulada": 4100.56
+    },
+    {
+      "data": "2019-03-31",
+      "cambio": 3.8967,
+      "var_12m": 17.24,
+      "var_acumulada": 4278.31
+    },
+    {
+      "data": "2019-04-30",
+      "cambio": 3.9453,
+      "var_12m": 13.33,
+      "var_acumulada": 4332.92
+    },
+    {
+      "data": "2019-05-31",
+      "cambio": 3.9407,
+      "var_12m": 5.45,
+      "var_acumulada": 4327.75
+    },
+    {
+      "data": "2019-06-30",
+      "cambio": 3.8322,
+      "var_12m": -0.61,
+      "var_acumulada": 4205.84
+    },
+    {
+      "data": "2019-07-31",
+      "cambio": 3.7649,
+      "var_12m": 0.27,
+      "var_acumulada": 4130.22
+    },
+    {
+      "data": "2019-08-31",
+      "cambio": 4.1385,
+      "var_12m": 0.08,
+      "var_acumulada": 4550.0
+    },
+    {
+      "data": "2019-09-30",
+      "cambio": 4.1644,
+      "var_12m": 4.01,
+      "var_acumulada": 4579.1
+    },
+    {
+      "data": "2019-10-31",
+      "cambio": 4.0041,
+      "var_12m": 7.7,
+      "var_acumulada": 4398.99
+    },
+    {
+      "data": "2019-11-30",
+      "cambio": 4.224,
+      "var_12m": 9.34,
+      "var_acumulada": 4646.07
+    },
+    {
+      "data": "2019-12-31",
+      "cambio": 4.0307,
+      "var_12m": 4.02,
+      "var_acumulada": 4428.88
+    },
+    {
+      "data": "2020-01-31",
+      "cambio": 4.2695,
+      "var_12m": 16.91,
+      "var_acumulada": 4697.19
+    },
+    {
+      "data": "2020-02-29",
+      "cambio": 4.4987,
+      "var_12m": 20.33,
+      "var_acumulada": 4954.72
+    },
+    {
+      "data": "2020-03-31",
+      "cambio": 5.1987,
+      "var_12m": 33.41,
+      "var_acumulada": 5741.24
+    },
+    {
+      "data": "2020-04-30",
+      "cambio": 5.427,
+      "var_12m": 37.56,
+      "var_acumulada": 5997.75
+    },
+    {
+      "data": "2020-05-31",
+      "cambio": 5.4263,
+      "var_12m": 37.7,
+      "var_acumulada": 5996.97
+    },
+    {
+      "data": "2020-06-30",
+      "cambio": 5.476,
+      "var_12m": 42.89,
+      "var_acumulada": 6052.81
+    },
+    {
+      "data": "2020-07-31",
+      "cambio": 5.2033,
+      "var_12m": 38.21,
+      "var_acumulada": 5746.4
+    },
+    {
+      "data": "2020-08-31",
+      "cambio": 5.4713,
+      "var_12m": 32.2,
+      "var_acumulada": 6047.53
+    },
+    {
+      "data": "2020-09-30",
+      "cambio": 5.6407,
+      "var_12m": 35.45,
+      "var_acumulada": 6237.87
+    },
+    {
+      "data": "2020-10-31",
+      "cambio": 5.7718,
+      "var_12m": 44.15,
+      "var_acumulada": 6385.17
+    },
+    {
+      "data": "2020-11-30",
+      "cambio": 5.3317,
+      "var_12m": 26.22,
+      "var_acumulada": 5890.67
+    },
+    {
+      "data": "2020-12-31",
+      "cambio": 5.1967,
+      "var_12m": 28.93,
+      "var_acumulada": 5738.99
+    },
+    {
+      "data": "2021-01-31",
+      "cambio": 5.4759,
+      "var_12m": 28.26,
+      "var_acumulada": 6052.7
+    },
+    {
+      "data": "2021-02-28",
+      "cambio": 5.5302,
+      "var_12m": 22.93,
+      "var_acumulada": 6113.71
+    },
+    {
+      "data": "2021-03-31",
+      "cambio": 5.6973,
+      "var_12m": 9.59,
+      "var_acumulada": 6301.46
+    },
+    {
+      "data": "2021-04-30",
+      "cambio": 5.4036,
+      "var_12m": -0.43,
+      "var_acumulada": 5971.46
+    },
+    {
+      "data": "2021-05-31",
+      "cambio": 5.2322,
+      "var_12m": -3.58,
+      "var_acumulada": 5778.88
+    },
+    {
+      "data": "2021-06-30",
+      "cambio": 5.0022,
+      "var_12m": -8.65,
+      "var_acumulada": 5520.45
+    },
+    {
+      "data": "2021-07-31",
+      "cambio": 5.1216,
+      "var_12m": -1.57,
+      "var_acumulada": 5654.61
+    },
+    {
+      "data": "2021-08-31",
+      "cambio": 5.1433,
+      "var_12m": -5.99,
+      "var_acumulada": 5678.99
+    },
+    {
+      "data": "2021-09-30",
+      "cambio": 5.4394,
+      "var_12m": -3.57,
+      "var_acumulada": 6011.69
+    },
+    {
+      "data": "2021-10-31",
+      "cambio": 5.643,
+      "var_12m": -2.23,
+      "var_acumulada": 6240.45
+    },
+    {
+      "data": "2021-11-30",
+      "cambio": 5.6199,
+      "var_12m": 5.41,
+      "var_acumulada": 6214.49
+    },
+    {
+      "data": "2021-12-31",
+      "cambio": 5.5805,
+      "var_12m": 7.39,
+      "var_acumulada": 6170.22
+    },
+    {
+      "data": "2022-01-31",
+      "cambio": 5.3574,
+      "var_12m": -2.16,
+      "var_acumulada": 5919.55
+    },
+    {
+      "data": "2022-02-28",
+      "cambio": 5.1394,
+      "var_12m": -7.07,
+      "var_acumulada": 5674.61
+    },
+    {
+      "data": "2022-03-31",
+      "cambio": 4.7378,
+      "var_12m": -16.84,
+      "var_acumulada": 5223.37
+    },
+    {
+      "data": "2022-04-30",
+      "cambio": 4.9191,
+      "var_12m": -8.97,
+      "var_acumulada": 5427.08
+    },
+    {
+      "data": "2022-05-31",
+      "cambio": 4.7289,
+      "var_12m": -9.62,
+      "var_acumulada": 5213.37
+    },
+    {
+      "data": "2022-06-30",
+      "cambio": 5.238,
+      "var_12m": 4.71,
+      "var_acumulada": 5785.39
+    },
+    {
+      "data": "2022-07-31",
+      "cambio": 5.1884,
+      "var_12m": 1.3,
+      "var_acumulada": 5729.66
+    },
+    {
+      "data": "2022-08-31",
+      "cambio": 5.179,
+      "var_12m": 0.69,
+      "var_acumulada": 5719.1
+    },
+    {
+      "data": "2022-09-30",
+      "cambio": 5.4066,
+      "var_12m": -0.6,
+      "var_acumulada": 5974.83
+    },
+    {
+      "data": "2022-10-31",
+      "cambio": 5.257,
+      "var_12m": -6.84,
+      "var_acumulada": 5806.74
+    },
+    {
+      "data": "2022-11-30",
+      "cambio": 5.2941,
+      "var_12m": -5.8,
+      "var_acumulada": 5848.43
+    },
+    {
+      "data": "2022-12-31",
+      "cambio": 5.2177,
+      "var_12m": -6.5,
+      "var_acumulada": 5762.58
+    },
+    {
+      "data": "2023-01-31",
+      "cambio": 5.0993,
+      "var_12m": -4.82,
+      "var_acumulada": 5629.55
+    },
+    {
+      "data": "2023-02-28",
+      "cambio": 5.2078,
+      "var_12m": 1.33,
+      "var_acumulada": 5751.46
+    },
+    {
+      "data": "2023-03-31",
+      "cambio": 5.0804,
+      "var_12m": 7.23,
+      "var_acumulada": 5608.31
+    },
+    {
+      "data": "2023-04-30",
+      "cambio": 5.0007,
+      "var_12m": 1.66,
+      "var_acumulada": 5518.76
+    },
+    {
+      "data": "2023-05-31",
+      "cambio": 5.0959,
+      "var_12m": 7.76,
+      "var_acumulada": 5625.73
+    },
+    {
+      "data": "2023-06-30",
+      "cambio": 4.8192,
+      "var_12m": -8.0,
+      "var_acumulada": 5314.83
+    },
+    {
+      "data": "2023-07-31",
+      "cambio": 4.7415,
+      "var_12m": -8.61,
+      "var_acumulada": 5227.53
+    },
+    {
+      "data": "2023-08-31",
+      "cambio": 4.9219,
+      "var_12m": -4.96,
+      "var_acumulada": 5430.22
+    },
+    {
+      "data": "2023-09-30",
+      "cambio": 5.0076,
+      "var_12m": -7.38,
+      "var_acumulada": 5526.52
+    },
+    {
+      "data": "2023-10-31",
+      "cambio": 5.0575,
+      "var_12m": -3.79,
+      "var_acumulada": 5582.58
+    },
+    {
+      "data": "2023-11-30",
+      "cambio": 4.9355,
+      "var_12m": -6.77,
+      "var_acumulada": 5445.51
+    },
+    {
+      "data": "2023-12-31",
+      "cambio": 4.8413,
+      "var_12m": -7.21,
+      "var_acumulada": 5339.66
+    },
+    {
+      "data": "2024-01-31",
+      "cambio": 4.9535,
+      "var_12m": -2.86,
+      "var_acumulada": 5465.73
+    },
+    {
+      "data": "2024-02-29",
+      "cambio": 4.9833,
+      "var_12m": -4.31,
+      "var_acumulada": 5499.21
+    },
+    {
+      "data": "2024-03-31",
+      "cambio": 4.9962,
+      "var_12m": -1.66,
+      "var_acumulada": 5513.71
+    },
+    {
+      "data": "2024-04-30",
+      "cambio": 5.1718,
+      "var_12m": 3.42,
+      "var_acumulada": 5711.01
+    },
+    {
+      "data": "2024-05-31",
+      "cambio": 5.2416,
+      "var_12m": 2.86,
+      "var_acumulada": 5789.44
+    },
+    {
+      "data": "2024-06-30",
+      "cambio": 5.5589,
+      "var_12m": 15.35,
+      "var_acumulada": 6145.96
+    },
+    {
+      "data": "2024-07-31",
+      "cambio": 5.6621,
+      "var_12m": 19.42,
+      "var_acumulada": 6261.91
+    },
+    {
+      "data": "2024-08-31",
+      "cambio": 5.6562,
+      "var_12m": 14.92,
+      "var_acumulada": 6255.28
+    },
+    {
+      "data": "2024-09-30",
+      "cambio": 5.4481,
+      "var_12m": 8.8,
+      "var_acumulada": 6021.46
+    },
+    {
+      "data": "2024-10-31",
+      "cambio": 5.7779,
+      "var_12m": 14.24,
+      "var_acumulada": 6392.02
+    },
+    {
+      "data": "2024-11-30",
+      "cambio": 6.0535,
+      "var_12m": 22.65,
+      "var_acumulada": 6701.69
+    },
+    {
+      "data": "2024-12-31",
+      "cambio": 6.1923,
+      "var_12m": 27.91,
+      "var_acumulada": 6857.64
+    },
+    {
+      "data": "2025-01-31",
+      "cambio": 5.8301,
+      "var_12m": 17.7,
+      "var_acumulada": 6450.67
+    },
+    {
+      "data": "2025-02-28",
+      "cambio": 5.8488,
+      "var_12m": 17.37,
+      "var_acumulada": 6471.69
+    },
+    {
+      "data": "2025-03-31",
+      "cambio": 5.7422,
+      "var_12m": 14.93,
+      "var_acumulada": 6351.91
+    },
+    {
+      "data": "2025-04-30",
+      "cambio": 5.6608,
+      "var_12m": 9.46,
+      "var_acumulada": 6260.45
+    },
+    {
+      "data": "2025-05-31",
+      "cambio": 5.7087,
+      "var_12m": 8.91,
+      "var_acumulada": 6314.27
+    },
+    {
+      "data": "2025-06-30",
+      "cambio": 5.4571,
+      "var_12m": -1.83,
+      "var_acumulada": 6031.57
+    },
+    {
+      "data": "2025-07-31",
+      "cambio": 5.6021,
+      "var_12m": -1.06,
+      "var_acumulada": 6194.49
+    },
+    {
+      "data": "2025-08-31",
+      "cambio": 5.4264,
+      "var_12m": -4.06,
+      "var_acumulada": 5997.08
+    },
+    {
+      "data": "2025-09-30",
+      "cambio": 5.3186,
+      "var_12m": -2.38,
+      "var_acumulada": 5875.96
+    },
+    {
+      "data": "2025-10-31",
+      "cambio": 5.3843,
+      "var_12m": -6.81,
+      "var_acumulada": 5949.78
+    },
+    {
+      "data": "2025-11-30",
+      "cambio": 5.3338,
+      "var_12m": -11.89,
+      "var_acumulada": 5893.03
+    },
+    {
+      "data": "2025-12-31",
+      "cambio": 5.5024,
+      "var_12m": -11.14,
+      "var_acumulada": 6082.47
+    },
+    {
+      "data": "2026-01-31",
+      "cambio": 5.2301,
+      "var_12m": -10.29,
+      "var_acumulada": 5776.52
+    },
+    {
+      "data": "2026-02-28",
+      "cambio": 5.1495,
+      "var_12m": -11.96,
+      "var_acumulada": 5685.96
+    },
+    {
+      "data": "2026-03-31",
+      "cambio": 5.2194,
+      "var_12m": -9.1,
+      "var_acumulada": 5764.49
+    },
+    {
+      "data": "2026-04-30",
+      "cambio": 5.0083,
+      "var_12m": -11.53,
+      "var_acumulada": 5527.3
+    }
+  ],
+  "eventos": [
+    {
+      "data": "1999-01-29",
+      "label": "Desvalorização após crise asiática"
+    },
+    {
+      "data": "2002-09-01",
+      "label": "Crise cambial, Lula eleito"
+    },
+    {
+      "data": "2008-09-01",
+      "label": "Crise financeira global"
+    },
+    {
+      "data": "2011-09-01",
+      "label": "Apreciação do real, commodity boom"
+    },
+    {
+      "data": "2014-06-01",
+      "label": "Início depreciação, fim do boom"
+    },
+    {
+      "data": "2016-01-01",
+      "label": "Real atinge R$ 4 por dólar"
+    },
+    {
+      "data": "2020-03-01",
+      "label": "Pandemia, safe haven para dólar"
+    },
+    {
+      "data": "2020-05-01",
+      "label": "Real no pior nível (R$ 5,90)"
+    },
+    {
+      "data": "2022-09-29",
+      "label": "Real atinge pior nível histórico (R$ 5,50)"
+    },
+    {
+      "data": "2023-05-01",
+      "label": "Lula volta ao poder, real enfraquece"
+    }
+  ],
+  "estatisticas": {
+    "data_atual": "Apr/2026",
+    "valor_atual": 5.01,
+    "valor_minimo": 0.09,
+    "data_minimo": "1984-11",
+    "valor_maximo": 6.19,
+    "data_maximo": "2024-12",
+    "media": 2.81,
+    "variacao_percentual": 5527.3
+  }
+}

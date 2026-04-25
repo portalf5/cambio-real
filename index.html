@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Quatro décadas, R$ 6,27: como o real perdeu poder de compra frente ao dólar | Portal F5</title>
+<meta name="description" content="Levantamento com dados do Banco Central mostra como o dólar saiu de centavos equivalentes em 1984 para o recorde de R$ 6,27 em 2024 e o que isso revela sobre a dificuldade histórica de preservação de valor da moeda brasileira.">
+<meta property="og:title" content="Quatro décadas, R$ 6,27: como o real perdeu poder de compra frente ao dólar">
+<meta property="og:description" content="Da hiperinflação dos anos 1980 ao recorde de R$ 6,27 em dezembro de 2024, a curva do câmbio revela crises recorrentes e a dificuldade histórica de preservação de valor da moeda brasileira.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+/* ─── TOKENS ──────────────────────────────────────────── */
+:root {
+  --bg:      #0b0b09;
+  --bg2:     #111110;
+  --ink:     #e2ddd2;
+  --ink2:    #8f8878;
+  --ink3:    #4a4740;
+  --blue:    #1e3a5f;
+  --blue2:   #4a90e2;
+  --border:  rgba(30,58,95,.16);
+  --w-text:  720px;
+  --w-wide:  1060px;
+  --pad-x:   clamp(1.25rem, 6vw, 2.5rem);
+}
+
+/* ─── RESET ───────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(16px, 1.15vw, 18px);
+  line-height: 1.78;
+  overflow-x: hidden;
+}
+
+/* ─── WRAPPER CENTRAL ─────────────────────────────────── */
+/* Todos os blocos usam .wrap para centrar */
+.wrap-text { max-width: var(--w-text); margin: 0 auto; padding: 0 var(--pad-x); }
+.wrap-wide { max-width: var(--w-wide); margin: 0 auto; padding: 0 var(--pad-x); }
+
+/* ─── PORTAL BAR ──────────────────────────────────────── */
+.portalbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: .9rem var(--pad-x);
+  border-bottom: 1px solid var(--border);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .7rem; text-transform: uppercase; letter-spacing: .15em;
+}
+.portalbar a { color: var(--blue2); text-decoration: none; font-weight: 600; }
+.portalbar span { color: var(--ink3); }
+
+/* ─── HEADER ──────────────────────────────────────────── */
+header { padding: clamp(3rem,7vw,5rem) var(--pad-x) clamp(2rem,4vw,3rem); border-bottom: 1px solid var(--border); }
+header > * { max-width: var(--w-text); margin-left: auto; margin-right: auto; }
+
+.rubrica {
+  display: block;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .68rem; text-transform: uppercase; letter-spacing: .18em;
+  color: var(--blue2); margin-bottom: clamp(.8rem,2vw,1.2rem);
+}
+h1 {
+  font-size: clamp(1.75rem, 4vw, 2.9rem);
+  font-weight: 700; line-height: 1.1; letter-spacing: -.015em;
+  margin-bottom: clamp(.75rem,1.5vw,1rem);
+}
+.subtitulo {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: clamp(.95rem,1.5vw,1.1rem);
+  color: var(--ink2); line-height: 1.65;
+  margin-bottom: clamp(1.5rem,3vw,2rem);
+}
+.byline {
+  display: flex; flex-wrap: wrap; gap: .4rem 2rem;
+  border-top: 1px solid var(--border);
+  padding-top: clamp(.9rem,2vw,1.3rem);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .82rem; color: var(--ink3);
+}
+.byline-item { display: flex; flex-direction: column; gap: .15rem; }
+.byline-item strong { color: var(--ink2); font-weight: 600; font-size: .75rem; }
+
+/* ─── HERO DATA CARDS ─────────────────────────────────── */
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+}
+.hero-cell {
+  padding: clamp(1.2rem,3vw,1.8rem);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.hero-label {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .68rem; text-transform: uppercase; letter-spacing: .12em;
+  color: var(--ink3); margin-bottom: .55rem; font-weight: 600;
+}
+.hero-num {
+  font-family: 'Libre Baskerville', serif;
+  font-size: clamp(1.5rem,3.2vw,2.3rem);
+  font-style: italic; font-weight: 700;
+  color: var(--blue2); line-height: 1; margin-bottom: .35rem;
+}
+.hero-desc {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .76rem; color: var(--ink3); line-height: 1.4;
+}
+
+/* ─── CORPO ───────────────────────────────────────────── */
+.corpo {
+  padding: clamp(2rem,5vw,3.5rem) 0;
+}
+.corpo p {
+  margin-bottom: clamp(.9rem,2vw,1.4rem);
+  color: var(--ink2); line-height: 1.82;
+}
+.corpo p strong { color: var(--ink); }
+
+.pull {
+  border-top: 2px solid var(--blue2);
+  border-bottom: 1px solid var(--border);
+  padding: clamp(1rem,2vw,1.5rem) 0;
+  margin: clamp(1.5rem,3vw,2.5rem) 0;
+  font-style: italic; color: var(--ink);
+  font-size: 1.05em; line-height: 1.75;
+}
+
+/* ─── DIVIDER ─────────────────────────────────────────── */
+.divider { padding: 0; }
+.divider hr { border: none; border-top: 1px solid var(--border); margin: 0; }
+
+/* ─── SECTION INTRO ───────────────────────────────────── */
+.sec-intro {
+  padding: clamp(2rem,4vw,3rem) 0 clamp(1rem,2vw,1.5rem);
+}
+.sec-intro p { color: var(--ink2); line-height: 1.7; font-size: .95em; }
+.sec-title {
+  font-size: clamp(1.1rem,2vw,1.4rem);
+  font-weight: 700; margin-bottom: .5rem; color: var(--ink);
+}
+
+/* ─── GRÁFICO ─────────────────────────────────────────── */
+.fig-wrap {
+  padding: 0 0 clamp(2rem,4vw,3.5rem);
+}
+.fig-inner {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: clamp(1rem,2vw,1.6rem);
+}
+.fig-cap {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .76rem; color: var(--ink3);
+  margin-bottom: 1rem; line-height: 1.5;
+}
+canvas { display: block; width: 100% !important; min-height: 260px; }
+
+/* ─── TIMELINE EVENTOS ────────────────────────────────── */
+.eventos-wrap { padding: 0 0 clamp(2rem,4vw,3.5rem); }
+.eventos-intro {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .85rem; color: var(--ink3);
+  margin-bottom: 1.2rem; line-height: 1.6;
+}
+.eventos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1px; background: var(--border);
+  border: 1px solid var(--border);
+}
+.evento { background: var(--bg2); padding: clamp(.9rem,2vw,1.3rem); }
+.evento-data {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .66rem; text-transform: uppercase;
+  letter-spacing: .1em; color: var(--blue2);
+  margin-bottom: .4rem; font-weight: 600;
+}
+.evento-label {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .83rem; color: var(--ink2);
+  margin-bottom: .5rem; line-height: 1.4;
+}
+.evento-val {
+  font-family: 'Libre Baskerville', serif;
+  font-size: clamp(1.2rem,2.5vw,1.65rem);
+  font-style: italic; font-weight: 700; color: var(--blue2);
+}
+
+/* ─── TABELA LINHA DO TEMPO ───────────────────────────── */
+.tabela-wrap { overflow-x: auto; margin-bottom: clamp(2rem,4vw,3rem); }
+table {
+  width: 100%; border-collapse: collapse;
+  font-family: 'Source Sans 3', sans-serif; font-size: .85rem;
+}
+th {
+  text-align: left; padding: .65rem .9rem;
+  border-bottom: 2px solid var(--blue);
+  color: var(--blue2); font-size: .7rem;
+  text-transform: uppercase; letter-spacing: .1em;
+}
+td { padding: .6rem .9rem; border-bottom: 1px solid var(--border); color: var(--ink2); }
+td:last-child { font-family: 'Libre Baskerville', serif; font-style: italic; color: var(--blue2); }
+tr:last-child td { border-bottom: none; }
+
+/* ─── NOTA METODOLÓGICA ───────────────────────────────── */
+.nota {
+  background: var(--bg2); border: 1px solid var(--border);
+  padding: clamp(1.2rem,3vw,1.8rem);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .8rem; line-height: 1.8; color: var(--ink3);
+  margin-bottom: clamp(2rem,4vw,3rem);
+}
+.nota a { color: var(--blue2); text-decoration: none; }
+.nota-titulo {
+  display: block; color: var(--blue2); font-weight: 600;
+  font-size: .7rem; text-transform: uppercase; letter-spacing: .1em;
+  margin-bottom: .5rem; margin-top: 1.1rem;
+}
+.nota-titulo:first-child { margin-top: 0; }
+
+/* ─── H2 SEO ──────────────────────────────────────────── */
+.sec-h2 {
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  font-weight: 700; color: var(--ink);
+  margin: clamp(2rem,4vw,3rem) 0 clamp(.6rem,1.5vw,1rem);
+  line-height: 1.25; letter-spacing: -.01em;
+}
+.sec-h2:first-child { margin-top: 0; }
+
+/* ─── BOX MARCOS ──────────────────────────────────────── */
+.box-marcos {
+  border: 1px solid var(--border);
+  background: var(--bg2);
+  padding: clamp(1rem,2vw,1.5rem);
+  margin: clamp(1.5rem,3vw,2.5rem) 0;
+}
+.box-marcos-titulo {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .68rem; text-transform: uppercase;
+  letter-spacing: .14em; color: var(--blue2);
+  font-weight: 600; margin-bottom: .9rem; display: block;
+}
+.box-marcos-lista {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px,1fr));
+  gap: .6rem;
+}
+.box-marcos-lista li {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .82rem; color: var(--ink2);
+  display: flex; flex-direction: column; gap: .15rem;
+}
+.box-marcos-lista li strong {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 1.1rem; font-style: italic;
+  color: var(--blue2); font-weight: 700;
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: clamp(1.5rem,3vw,2rem) var(--pad-x);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .76rem; color: var(--ink3);
+  display: flex; flex-wrap: wrap; gap: .75rem 2.5rem; align-items: center;
+}
+footer a { color: var(--blue2); text-decoration: none; }
+
+/* ─── RESPONSIVO ──────────────────────────────────────── */
+@media (max-width: 640px) {
+  .hero { grid-template-columns: 1fr 1fr; }
+  .eventos-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 380px) {
+  .hero { grid-template-columns: 1fr; }
+  .eventos-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+@media print { .portalbar, footer { display: none; } }
+</style>
+</head>
+<body>
+
+<!-- ─── NAV ───────────────────────────────────────────── -->
+<nav class="portalbar">
+  <a href="https://github.com/portalf5">Portal F5</a>
+  <span>Dados · Câmbio</span>
+</nav>
+
+<!-- ─── HEADER ────────────────────────────────────────── -->
+<header>
+  <span class="rubrica">Taxa de câmbio · Banco Central do Brasil · SGS 1</span>
+  <h1>Quatro décadas, R$ 6,27: como o real perdeu poder de compra frente ao dólar</h1>
+  <p class="subtitulo">Da hiperinflação dos anos 1980 ao recorde histórico de R$ 6,27 em dezembro de 2024, a curva do câmbio revela crises recorrentes, choques externos e a dificuldade histórica de preservação de valor da moeda brasileira.</p>
+  <div class="byline">
+    <div class="byline-item"><strong>Autoria</strong>Wederson Marinho, jornalista e cientista de dados, Portal F5</div>
+    <div class="byline-item"><strong>Fonte</strong>Banco Central do Brasil, Série SGS 1 (PTAX venda)</div>
+    <div class="byline-item"><strong>Período</strong>Nov/1984 a abr/2026</div>
+  </div>
+</header>
+
+<!-- ─── HERO CARDS ────────────────────────────────────── -->
+<div class="hero">
+  <div class="hero-cell">
+    <div class="hero-label">Cotação mais recente</div>
+    <div class="hero-num">R$ 4,96</div>
+    <div class="hero-desc">Fechamento PTAX em 22/04/2026</div>
+  </div>
+  <div class="hero-cell">
+    <div class="hero-label">Máximo histórico</div>
+    <div class="hero-num">R$ 6,27</div>
+    <div class="hero-desc">Fechamento PTAX em 18/12/2024</div>
+  </div>
+  <div class="hero-cell">
+    <div class="hero-label">Primeiro R$ 6</div>
+    <div class="hero-num">Nov/2024</div>
+    <div class="hero-desc">Primeira vez na história do real</div>
+  </div>
+</div>
+
+<!-- ─── CORPO PRINCIPAL ───────────────────────────────── -->
+<div class="wrap-text">
+  <div class="corpo">
+
+    <h2 class="sec-h2">Quando o dólar bateu recorde no Brasil</h2>
+
+    <p>Em novembro de 1984, a série histórica de câmbio do Banco Central registrou sua primeira cotação disponível. O dólar valia menos de R$ 0,10 em valores convertidos para equivalência no real atual. O Brasil ainda atravessava o fim do regime militar, convivia com inflação elevada e buscava estabilização monetária.</p>
+
+    <p>Quarenta anos depois, em 18 de dezembro de 2024, o dólar encerrou o dia em R$ 6,2679 na PTAX, o maior fechamento oficial desde a criação do real em 1994. (A máxima intradiária chegou próximo de R$ 6,31, mas o fechamento PTAX oficial foi R$ 6,2679.) Entre os dois pontos, a trajetória do câmbio se transformou em uma radiografia da economia brasileira.</p>
+
+    <p>Cada salto da moeda americana coincidiu com momentos de estresse econômico, fiscal ou político que pressionaram a percepção de risco do país. Cada recuo foi parcial. Em termos históricos, o real recupera pouco e perde muito. Economistas costumam associar esse padrão ao chamado <strong>efeito catraca</strong>: a moeda se desvaloriza rapidamente em momentos de estresse, mas raramente retorna ao patamar anterior.</p>
+
+    <h2 class="sec-h2">Como o dólar alto afeta seu bolso</h2>
+
+    <div class="pull">
+      Se um brasileiro converteu R$ 1.000 em dólares em 2010, quando o câmbio PTAX estava próximo de R$ 1,66, teria comprado US$ 602,41. No fechamento PTAX de 18 de dezembro de 2024, esses mesmos dólares valeriam R$ 3.775,84, quase quatro vezes o valor original. Quem permaneceu em reais preservou o valor nominal. Quem manteve dólares preservou poder de compra relativo.
+    </div>
+
+    <p>Câmbio elevado não é apenas tema de mercado financeiro. Ele impacta notebooks, celulares e eletrônicos importados, máquinas industriais e peças, viagens internacionais, remédios e insumos dolarizados, empresas com dívida externa e inflação indireta em diversos setores. Quando o real perde valor, parte da economia paga a conta.</p>
+
+  </div>
+</div>
+
+<div class="divider"><div class="wrap-text"><hr></div></div>
+
+<!-- ─── GRÁFICO ────────────────────────────────────────── -->
+<div class="wrap-wide">
+  <div class="sec-intro">
+    <h2 class="sec-h2">Série histórica do dólar no Brasil</h2>
+    <p>Dados PTAX do Banco Central (SGS 1). Cada pico corresponde a um evento econômico real documentado. O máximo histórico de R$ 6,2679 foi o fechamento PTAX de 18 de dezembro de 2024.</p>
+  </div>
+  <div class="fig-wrap">
+    <div class="fig-inner">
+      <p class="fig-cap">Taxa de câmbio USD/BRL, fechamento PTAX mensal. Fonte: BCB SGS 1. Valores anteriores a jul/1994 convertidos para equivalência no real via encadeamento BCB. Máximo histórico: R$ 6,2679, fechamento PTAX de 18/12/2024.</p>
+      <canvas id="chart" height="320"></canvas>
+    </div>
+  </div>
+</div>
+
+<!-- ─── EVENTOS ────────────────────────────────────────── -->
+<div class="wrap-wide">
+  <div class="eventos-wrap">
+    <p class="eventos-intro">Fechamento PTAX do dólar em momentos de grandes eventos econômicos e políticos. Valores do dia ou do mês mais próximo disponível na série do BCB.</p>
+    <div class="eventos-grid" id="eventos"></div>
+  </div>
+</div>
+
+<div class="divider"><div class="wrap-text"><hr></div></div>
+
+<!-- ─── O QUE EXPLICA ─────────────────────────────────── -->
+<div class="wrap-text">
+  <div class="corpo">
+    <h2 class="sec-h2">Por que o dólar subiu tanto no Brasil</h2>
+
+    <p><strong>1999: fim das bandas cambiais.</strong> O Brasil abandonou o regime de bandas cambiais e adotou câmbio flutuante. O movimento resultou da pressão acumulada das crises asiática (1997) e russa (1998), somada à fragilidade fiscal e ataques especulativos. O dólar saltou de R$ 1,21 para R$ 1,62 em semanas.</p>
+
+    <p><strong>2002:</strong> Incerteza eleitoral somada a risco emergente elevado e contágio da crise argentina. O dólar atingiu R$ 3,85 em setembro. Não foi apenas desconfiança com o resultado eleitoral, foi um ambiente global adverso para emergentes, com o Brasil em posição fiscal fragilizada.</p>
+
+    <p><strong>2004 a 2011:</strong> Boom das commodities. Exportações em alta, entrada de dólares, real se fortalece. É a única janela em que o real sustentou patamar baixo por período prolongado, ancorado em preços de commodities, não em fundamentos estruturais.</p>
+
+    <p><strong>2014 a 2016:</strong> Fim do boom. Commodities caem, receita de exportação recua, déficit fiscal se agrava. Real perde força de forma acelerada. Em janeiro de 2016, o dólar ultrapassa R$ 4 pela primeira vez.</p>
+
+    <p><strong>2020:</strong> Pandemia. Fuga global de risco. Dólar atingiu R$ 5,90 em maio, que era, até então, o pior nível da série.</p>
+
+    <p><strong>2022:</strong> Federal Reserve americano inicia ciclo de alta de juros mais agressivo em décadas. Capital sai de emergentes. Real pressiona.</p>
+
+    <p><strong>2024:</strong> Dólar supera R$ 6 pela primeira vez na história do real, em novembro. Em 18 de dezembro atinge R$ 6,2679 no fechamento PTAX. Dois fatores combinados: pacote fiscal percebido como insuficiente pelo mercado e Fed sinalizando menos cortes em 2025 do que o esperado, segundo projeções divulgadas em dezembro de 2024.</p>
+
+    <p>O real não desvaloriza apenas por um evento isolado. Ele responde, ao longo de décadas, à combinação de desequilíbrios internos, vulnerabilidade externa, baixa previsibilidade fiscal e ciclos globais de liquidez. Por isso, o câmbio funciona como um termômetro da confiança no país.</p>
+  </div>
+</div>
+
+<!-- ─── TABELA ─────────────────────────────────────────── -->
+<div class="wrap-wide">
+  <div class="sec-intro" style="padding-top:0">
+    <h2 class="sec-h2">Maiores marcos do dólar frente ao real</h2>
+  </div>
+
+  <!-- Box visual de marcos -->
+  <div class="box-marcos">
+    <span class="box-marcos-titulo">Fechamento PTAX em datas históricas</span>
+    <ul class="box-marcos-lista">
+      <li><strong>R$ 1,62</strong>Jan/1999: Fim das bandas</li>
+      <li><strong>R$ 3,85</strong>Set/2002: Crise eleitoral</li>
+      <li><strong>R$ 1,56</strong>Jul/2011: Pico do real</li>
+      <li><strong>R$ 4,04</strong>Jan/2016: 1º R$ 4</li>
+      <li><strong>R$ 5,90</strong>Mai/2020: Pandemia</li>
+      <li><strong>R$ 6,07</strong>Nov/2024: 1º R$ 6</li>
+      <li><strong>R$ 6,27</strong>Dez/2024: Recorde absoluto</li>
+      <li><strong>R$ 4,96</strong>Abr/2026: Cotação atual</li>
+    </ul>
+  </div>
+
+  <div class="tabela-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Evento</th>
+          <th>USD/BRL (PTAX)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Jan/1999</td><td>Fim das bandas cambiais</td><td>R$ 1,62</td></tr>
+        <tr><td>Set/2002</td><td>Crise eleitoral e risco emergente</td><td>R$ 3,85</td></tr>
+        <tr><td>Set/2008</td><td>Crise financeira global</td><td>R$ 1,92</td></tr>
+        <tr><td>Jul/2011</td><td>Pico de força do real (boom das commodities)</td><td>R$ 1,56</td></tr>
+        <tr><td>Jan/2016</td><td>Primeiro fechamento acima de R$ 4</td><td>R$ 4,04</td></tr>
+        <tr><td>Mai/2020</td><td>Pandemia (máximo anterior)</td><td>R$ 5,90</td></tr>
+        <tr><td>Nov/2024</td><td>Primeiro fechamento acima de R$ 6</td><td>R$ 6,07</td></tr>
+        <tr><td>18/12/2024</td><td>Máximo histórico PTAX</td><td>R$ 6,2679</td></tr>
+        <tr><td>22/04/2026</td><td>Cotação mais recente</td><td>R$ 4,96</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="divider"><div class="wrap-text"><hr></div></div>
+
+<!-- ─── METODOLOGIA ───────────────────────────────────── -->
+<div class="wrap-text">
+  <div class="corpo" style="padding-top:clamp(2rem,4vw,3rem)">
+    <h2 class="sec-h2">O que explica a desvalorização do real</h2>
+    <div class="nota">
+      <span class="nota-titulo">Série principal</span>
+      Banco Central do Brasil, SGS 1, Taxa de câmbio livre USD/BRL (PTAX venda). Disponível desde 28/11/1984. Série diária, consolidada em fechamento mensal para análise gráfica. Fechamentos exatos usados para datas citadas no texto.
+
+      <span class="nota-titulo">Conversão histórica</span>
+      Valores anteriores a julho de 1994 são encadeados conforme metodologia oficial do Banco Central para equivalência no real. O Brasil trocou de moeda diversas vezes entre 1942 e 1994. Sem esse encadeamento, comparações de longo prazo seriam inválidas. A série SGS 1 incorpora essas conversões.
+
+      <span class="nota-titulo">Máximo histórico</span>
+      R$ 6,2679 em 18/12/2024 (fechamento PTAX oficial). A máxima intradiária nesse dia foi próxima de R$ 6,31, mas o valor de referência para séries históricas é o fechamento PTAX. Fontes: Infomoney, CNN Brasil, Reuters.
+
+      <span class="nota-titulo">Reprodutibilidade</span>
+      Repositório público: <a href="https://github.com/portalf5/cambio-real">github.com/portalf5/cambio-real</a>. Dados estruturados em JSON. Código Python incluído. Qualquer pessoa pode auditar ou estender a análise.
+
+      <span class="nota-titulo">Licenças</span>
+      Código: MIT License · Dados BCB: ODbL (Open Data Commons Open Database License)
+    </div>
+  </div>
+</div>
+
+<!-- ─── FOOTER ─────────────────────────────────────────── -->
+<footer>
+  <span><a href="https://github.com/portalf5/cambio-real">Código-fonte · GitHub</a></span>
+  <span>Wederson Marinho · Portal F5</span>
+  <span>Dados: BCB SGS 1 · ODbL</span>
+</footer>
+
+<!-- ─── SCRIPT ─────────────────────────────────────────── -->
+<script>
+let dados = null;
+
+async function carregarDados() {
+  try {
+    const res = await fetch('data/cambio.json');
+    if (!res.ok) throw new Error('Falha ao carregar JSON');
+    dados = await res.json();
+    inicializar();
+  } catch (e) {
+    console.error("Erro:", e);
+    document.getElementById('eventos').innerHTML = '<p style="padding:1rem;color:red;">Erro ao carregar dados da API local.</p>';
+  }
+}
+
+function inicializar() {
+
+// ─── EVENTOS ──────────────────────────────────────────────
+const evGrid = document.getElementById('eventos');
+dados.eventos.forEach(ev => {
+  const pt = dados.serie.find(d => d.data === ev.data)
+          || dados.serie.find(d => d.data.substring(0,7) === ev.data.substring(0,7));
+  const div = document.createElement('div');
+  div.className = 'evento';
+  div.innerHTML =
+    `<div class="evento-data">${ev.data.substring(0,7).replace('-','/')}</div>` +
+    `<div class="evento-label">${ev.label}</div>` +
+    `<div class="evento-val">${pt ? 'R$\u00a0' + pt.cambio.toFixed(2) : '—'}</div>`;
+    evGrid.appendChild(div);
+  });
+
+  desenharGrafico();
+}
+
+// ─── GRÁFICO ───────────────────────────────────────────────
+function desenharGrafico() {
+  const canvas = document.getElementById('chart');
+  const dpr = window.devicePixelRatio || 1;
+  const CW  = (canvas.parentElement.offsetWidth || 680) - (clamp(16,24,32));
+  const CH  = Math.max(220, Math.min(360, CW * 0.38));
+
+  canvas.width  = CW * dpr;
+  canvas.height = CH * dpr;
+  canvas.style.width  = CW + 'px';
+  canvas.style.height = CH + 'px';
+
+  const ctx = canvas.getContext('2d');
+  ctx.scale(dpr, dpr);
+
+  const xs  = dados.serie.map(d => +new Date(d.data));
+  const ys  = dados.serie.map(d => d.cambio);
+  const x0  = Math.min(...xs), x1 = Math.max(...xs);
+  const yMax = Math.max(...ys);
+  const y0  = 0, y1 = yMax * 1.12;
+  const m   = { t:18, r:18, b:38, l:48 };
+  const w   = CW - m.l - m.r;
+  const h   = CH - m.t - m.b;
+
+  const px = d => m.l + ((d - x0) / (x1 - x0)) * w;
+  const py = v => m.t + h - ((v - y0) / (y1 - y0)) * h;
+
+  // Linhas horizontais de grid
+  for (let i = 0; i <= 6; i++) {
+    const yv = y0 + (y1 - y0) * i / 6;
+    ctx.strokeStyle = 'rgba(30,58,95,.07)';
+    ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(m.l, py(yv)); ctx.lineTo(m.l + w, py(yv)); ctx.stroke();
+    if (yv >= 1 || i === 0) {
+      ctx.fillStyle = '#4a4740';
+      ctx.font = '10px monospace';
+      ctx.textAlign = 'right';
+      ctx.fillText('R$' + yv.toFixed(1), m.l - 6, py(yv) + 4);
+    }
+  }
+
+  // Anos no eixo X
+  ctx.fillStyle = '#4a4740';
+  ctx.font = '10px monospace';
+  ctx.textAlign = 'center';
+  [1990,1995,1999,2005,2010,2015,2020,2024].forEach(a => {
+    const dx = px(+new Date(a + '-06-01'));
+    if (dx > m.l + 10 && dx < m.l + w - 10)
+      ctx.fillText(a, dx, m.t + h + 22);
+  });
+
+  // Área preenchida
+  ctx.fillStyle = 'rgba(30,58,95,.08)';
+  ctx.beginPath();
+  ctx.moveTo(px(xs[0]), m.t + h);
+  xs.forEach((x, i) => ctx.lineTo(px(x), py(ys[i])));
+  ctx.lineTo(px(xs[xs.length - 1]), m.t + h);
+  ctx.closePath();
+  ctx.fill();
+
+  // Linha principal
+  ctx.strokeStyle = '#4a90e2';
+  ctx.lineWidth = 2;
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  xs.forEach((x, i) => i === 0 ? ctx.moveTo(px(x), py(ys[i])) : ctx.lineTo(px(x), py(ys[i])));
+  ctx.stroke();
+
+  // Marca do máximo histórico
+  const maxIdx = ys.indexOf(Math.max(...ys));
+  const mx = px(xs[maxIdx]);
+  const my = py(ys[maxIdx]);
+  ctx.fillStyle = '#e05252';
+  ctx.beginPath(); ctx.arc(mx, my, 5, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#e2ddd2';
+  ctx.font = 'bold 10px monospace';
+  const lbl = 'R$ 6,27 ↑ máximo (dez/2024)';
+  const lado = mx > CW * 0.6 ? 'left' : 'right';
+  ctx.textAlign = lado;
+  ctx.fillText(lbl, lado === 'right' ? mx - 10 : mx + 10, my - 9);
+
+  // Eixos
+  ctx.strokeStyle = '#4a4740'; ctx.lineWidth = 1;
+  ctx.beginPath(); ctx.moveTo(m.l, m.t); ctx.lineTo(m.l, m.t + h); ctx.lineTo(m.l + w, m.t + h); ctx.stroke();
+}
+
+function clamp(min, val, max) { return Math.max(min, Math.min(max, val)); }
+window.addEventListener('load', carregarDados);
+window.addEventListener('resize', () => { clearTimeout(window._rt); window._rt = setTimeout(() => { if(dados) desenharGrafico(); }, 120); });
+</script>
+
+</body>
+</html>
